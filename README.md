@@ -1,5 +1,8 @@
 # Lab 05 · Implementing governance and security hardening in Azure
 
+### Watch me build this lab!
+🎬 [Watch the video walkthrough on Loom](https://www.loom.com/share/ac4a04f965b14457be304f3444bb25e7)
+
 **Pablo Molina Chemali** · Cloud security portfolio  
 Based on *Implementing Governance and Security Hardening* by Jhante Charles.
 
