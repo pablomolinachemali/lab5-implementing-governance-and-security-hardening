@@ -5,7 +5,7 @@ Based on *Implementing Governance and Security Hardening* by Jhante Charles.
 
 If Azure blocks a deployment, how do I know whether to review the user's access or change the deployment itself? I designed my walkthrough around two requests in the same resource group. A junior developer tries to create a storage account. An authorized operator then tries to deploy a virtual machine outside the approved size list. Both requests should fail, for different reasons.
 
-My background in homeland security management shapes the third question I ask here. **If an approved resource starts costing more than expected, who gets the warning and what should they check first?** I use a monthly budget to connect a technical decision to the person responsible for investigating it.
+**If an approved resource starts costing more than expected, who gets the warning and what should they check first?** I use a monthly budget to connect a technical decision to the person responsible for investigating it.
 
 ## Architecture
 
